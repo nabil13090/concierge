@@ -176,8 +176,7 @@ main.route-anim {
       rgba(247, 248, 251, 0.76) 82%,
       #f7f8fb 100%
     ),
-    url("https://static.wixstatic.com/media/1cb8fe7f155940f78e780de84330726e.jpg/v1/fill/w_1800,h_1600,al_c,q_85,enc_avif,quality_auto/1cb8fe7f155940f78e780de84330726e.jpg")
-      center/cover;
+    url("/images/hero-bg.jpg") center/cover;
   z-index: -4;
 }
 

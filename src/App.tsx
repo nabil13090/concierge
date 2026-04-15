@@ -21,7 +21,15 @@ function App() {
   useEffect(() => {
     const ctx = gsap.context(() => {
       gsap.fromTo(".route-anim", { y: 42, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8 });
-      gsap.fromTo(".reveal-up", { y: 56, opacity: 0 }, { y: 0, opacity: 1, duration: 0.9, stagger: 0.08 });
+
+      const revealElements = gsap.utils.toArray<HTMLElement>(".reveal-up");
+      if (revealElements.length > 0) {
+        gsap.fromTo(
+          revealElements,
+          { y: 56, opacity: 0 },
+          { y: 0, opacity: 1, duration: 0.9, stagger: 0.08 }
+        );
+      }
     });
     return () => ctx.revert();
   }, [location.pathname]);

@@ -2,14 +2,12 @@ export const serviceCards = [
   {
     title: "Voyages & Mobilite",
     text: "Jets prives, transferts, reservations d'hotels iconiques et itineraires construits minute par minute.",
-    image:
-      "https://static.wixstatic.com/media/2f611f_0e9bc8df2fcc4f21a8ecf87431f6aef4~mv2.jpg/v1/fill/w_900,h_620,al_c,q_85,enc_avif,quality_auto/2f611f_0e9bc8df2fcc4f21a8ecf87431f6aef4~mv2.jpg",
+    image: "/images/service-culture.jpg",
   },
   {
     title: "Gastronomie & Tables",
     text: "Acces privilegies, chefs prives et experiences signatures dans les meilleures maisons en France et a l'international.",
-    image:
-      "https://static.wixstatic.com/media/2f611f_4528617ff1ae4134bb69f4dcbf8ef8cd~mv2.jpg/v1/fill/w_900,h_620,al_c,q_85,enc_avif,quality_auto/2f611f_4528617ff1ae4134bb69f4dcbf8ef8cd~mv2.jpg",
+    image: "/images/service-culture.jpg",
   },
   {
     title: "Culture & Evenementiel",
@@ -20,8 +18,7 @@ export const serviceCards = [
   {
     title: "Bien-etre & Performance",
     text: "Spa, coaching, retraites et experts de confiance pour aligner energie, recuperation et performance.",
-    image:
-      "https://static.wixstatic.com/media/2f611f_58bc1a3a8ecf43f0a31fcbca5b3e7020~mv2.jpg/v1/fill/w_900,h_620,al_c,q_85,enc_avif,quality_auto/2f611f_58bc1a3a8ecf43f0a31fcbca5b3e7020~mv2.jpg",
+    image: "/images/service-culture.jpg",
   },
 ];
 
